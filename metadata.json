@@ -1,0 +1,6 @@
+{
+  "name": "PondiCare Hospital & Clinic Management System",
+  "description": "A premium, fully interactive, multi-role hospital and clinic management platform for healthcare providers in Pondicherry, India, featuring appointment booking, digital prescriptions, pharmacy inventory, lab report management, real-time chat, video consultations, and custom financial reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
